@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farm Market - Kisanmitrum</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ecommerce.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-text">Kisan<span>mitrum</span></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schemes.html">Schemes</a></li>
+                <li><a href="ecommerce.html" class="active">E-commerce</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="analysis.html">Data Analysis</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <h1>🛒 Farm Market</h1>
+            <p>Buy seeds, fertilizers, equipment and sell your produce</p>
+        </section>
+
+        <!-- Product Categories -->
+        <section class="categories">
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="seeds">Seeds</button>
+                <button class="tab-btn" data-category="fertilizers">Fertilizers</button>
+                <button class="tab-btn" data-category="equipment">Equipment</button>
+                <button class="tab-btn" data-category="produce">Sell Produce</button>
+            </div>
+
+            <!-- Seeds Products -->
+            <div class="products-grid active" id="seeds">
+                <div class="product-card">
+                    <div class="product-image">🌾</div>
+                    <div class="product-info">
+                        <h4>Jaya Rice Seeds</h4>
+                        <p class="product-desc">High-yield variety, suitable for Kerala climate</p>
+                        <div class="product-price">₹450/kg</div>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">🫘</div>
+                    <div class="product-info">
+                        <h4>Black Gram Seeds</h4>
+                        <p class="product-desc">Ideal for intercropping with rice</p>
+                        <div class="product-price">₹380/kg</div>
+                        <button class="btn btn-primary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sell Produce Section -->
+            <div class="sell-produce" id="produce">
+                <div class="sell-card">
+                    <h3>Sell Your Farm Produce</h3>
+                    <form class="sell-form">
+                        <input type="text" placeholder="Crop Name" required>
+                        <input type="number" placeholder="Quantity (kg)" required>
+                        <input type="number" placeholder="Expected Price per kg" required>
+                        <textarea placeholder="Quality Description"></textarea>
+                        <button type="submit" class="btn btn-secondary">List for Sale</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <!-- Same footer as index.html -->
+    </footer>
+
+    <script src="js/ecommerce.js"></script>
+</body>
+</html>

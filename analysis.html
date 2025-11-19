@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Analysis - Kisanmitrum</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/analysis.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-text">Kisan<span>mitrum</span></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schemes.html">Schemes</a></li>
+                <li><a href="ecommerce.html">E-commerce</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="analysis.html" class="active">Data Analysis</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Dashboard Header -->
+    <main class="container">
+        <section class="dashboard-header">
+            <h1>Kisanmitrum Farm Dashboard</h1>
+            <p>Empowering Smart Agriculture through AI & IoT</p>
+            <div class="language-select">
+                <label for="lang">Language:</label>
+                <select id="lang">
+                    <option value="en">English</option>
+                    <option value="hi">हिंदी</option>
+                    <option value="ml">മലയാളം</option>
+                </select>
+            </div>
+        </section>
+
+        <!-- Overview Cards -->
+        <section class="overview">
+            <div class="card">
+                <h2>Crop Health</h2>
+                <p class="status green">Good</p>
+            </div>
+            <div class="card">
+                <h2>Soil Fertility</h2>
+                <p class="status yellow">Moderate</p>
+            </div>
+            <div class="card">
+                <h2>Water Availability</h2>
+                <p class="status red">Low</p>
+            </div>
+            <div class="card">
+                <h2>Yield Prediction</h2>
+                <p class="status green">4.2 Tons</p>
+            </div>
+        </section>
+
+        <!-- AI Recommendations -->
+        <section class="ai-recommendations">
+            <h3>🤖 AI Farming Recommendations</h3>
+            <div class="recommendation-list">
+                <div class="recommendation-item">
+                    <strong>💧 Irrigation:</strong> Water field 2 in the next 4 hours
+                </div>
+                <div class="recommendation-item">
+                    <strong>🌱 Fertilizer:</strong> Apply organic compost for nitrogen boost
+                </div>
+                <div class="recommendation-item">
+                    <strong>🐛 Pest Control:</strong> Monitor for aphids in the eastern section
+                </div>
+            </div>
+        </section>
+
+        <!-- Metrics Section -->
+        <section class="metrics">
+            <div class="metric-card">
+                <div class="metric-graph"><canvas id="phChart"></canvas></div>
+                <div class="metric-info">
+                    <h3>Soil pH Trend (Last 7 Days)</h3>
+                    <p>Maintaining a pH around 6.5 ensures optimal nutrient absorption for your current crops.</p>
+                    <button class="btn btn-small btn-primary">View Detailed Report</button>
+                </div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-graph"><canvas id="moistureChart"></canvas></div>
+                <div class="metric-info">
+                    <h3>Soil Moisture (%)</h3>
+                    <p>Daily soil moisture levels help manage irrigation efficiently and prevent water wastage.</p>
+                    <button class="btn btn-small btn-primary">Optimize Irrigation</button>
+                </div>
+            </div>
+            <div class="metric-card">
+                <div class="metric-graph"><canvas id="temperatureChart"></canvas></div>
+                <div class="metric-info">
+                    <h3>Temperature (°C)</h3>
+                    <p>Tracking temperatures prevents heat stress and optimizes planting schedules for better yield.</p>
+                    <button class="btn btn-small btn-primary">Weather Forecast</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Details Section -->
+        <section class="details">
+            <div class="detail-box">
+                <h2>Multi-Crop System Benefits</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Crop Combination</th>
+                            <th>Benefit</th>
+                            <th>Yield Increase</th>
+                            <th>Soil Impact</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Rice + Black Gram</td>
+                            <td>Improves nitrogen content</td>
+                            <td>+15%</td>
+                            <td>Enhances fertility</td>
+                        </tr>
+                        <tr>
+                            <td>Coconut + Pepper</td>
+                            <td>Efficient space usage</td>
+                            <td>+12%</td>
+                            <td>Reduces erosion</td>
+                        </tr>
+                        <tr>
+                            <td>Banana + Turmeric</td>
+                            <td>Improves pest resistance</td>
+                            <td>+18%</td>
+                            <td>Better root aeration</td>
+                        </tr>
+                        <tr>
+                            <td>Maize + Beans</td>
+                            <td>Natural support system</td>
+                            <td>+14%</td>
+                            <td>Soil structure improvement</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="detail-box">
+                <h2>Pesticide & Fertilizer Suggestions</h2>
+                <div class="suggestion-item">
+                    <p><strong>🌾 Current Crop:</strong> Rice (Jaya Variety)</p>
+                    <p><strong>⚠️ Detected Issue:</strong> Mild nutrient deficiency</p>
+                    <p><strong>💊 Recommended Fertilizer:</strong> NPK 20:20:20</p>
+                    <p><strong>📏 Suggested Quantity:</strong> 50kg per acre</p>
+                    <p><strong>📅 Application Time:</strong> Early morning hours</p>
+                </div>
+                <div class="suggestion-item" style="margin-top: 1.5rem;">
+                    <p><strong>🐛 Pest Alert:</strong> Aphid presence detected</p>
+                    <p><strong>🛡️ Recommended Pesticide:</strong> Imidacloprid 17.8% SL</p>
+                    <p><strong>📏 Quantity:</strong> 200 ml per acre</p>
+                    <p><strong>🔒 Safety Note:</strong> Avoid spraying during high wind or direct sunlight</p>
+                </div>
+            </div>
+
+            <div class="detail-box">
+                <h2>Smart Farming Recommendations</h2>
+                <ul>
+                    <li>🚜 Prepare field for next cropping season - optimal window opens in 15 days</li>
+                    <li>💧 Schedule irrigation for Thursday morning based on weather forecast</li>
+                    <li>🌱 Consider intercropping with black gram for soil health improvement</li>
+                    <li>📊 Soil testing recommended in 2 weeks for nutrient analysis</li>
+                    <li>🌧️ Rainfall expected this weekend - delay fertilizer application</li>
+                    <li>🔄 Crop rotation with legumes suggested for next season</li>
+                </ul>
+                <button class="btn btn-primary" style="margin-top: 1.5rem; width: 100%;">
+                    📋 Generate Detailed Farming Plan
+                </button>
+            </div>
+        </section>
+
+        <!-- Rover Data Section -->
+        <section class="rover-section">
+            <h2>🌾 Kisan Sakhi Rover Analysis</h2>
+            <div class="rover-data-grid">
+                <div class="rover-data-card">
+                    <h4>Soil pH Analysis</h4>
+                    <div class="rover-value">6.5</div>
+                    <p>✅ Optimal for rice cultivation</p>
+                    <span class="rover-status good">Good</span>
+                </div>
+                <div class="rover-data-card">
+                    <h4>Moisture Levels</h4>
+                    <div class="rover-value">68%</div>
+                    <p>💧 Normal range maintained</p>
+                    <span class="rover-status good">Good</span>
+                </div>
+                <div class="rover-data-card">
+                    <h4>Temperature</h4>
+                    <div class="rover-value">28°C</div>
+                    <p>🌡️ Ideal for current crops</p>
+                    <span class="rover-status good">Good</span>
+                </div>
+                <div class="rover-data-card">
+                    <h4>Nutrient Level</h4>
+                    <div class="rover-value">72%</div>
+                    <p>⚠️ Nitrogen slightly low</p>
+                    <span class="rover-status warning">Monitor</span>
+                </div>
+            </div>
+            <div class="rover-actions">
+                <button class="btn btn-secondary">📥 Download Full Report</button>
+                <button class="btn btn-primary">🔄 Book New Soil Test</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>Kisanmitrum</h3>
+                <p style="font-size: 1.1rem; line-height: 1.7;">Your digital friend in farming, empowering Kerala's smallholder farmers with AI-powered, personalized agricultural advice.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f">📘</i></a>
+                    <a href="#"><i class="fab fa-twitter">🐦</i></a>
+                    <a href="#"><i class="fab fa-instagram">📷</i></a>
+                    <a href="#"><i class="fab fa-linkedin-in">💼</i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="schemes.html">Schemes</a></li>
+                    <li><a href="ecommerce.html">E-commerce</a></li>
+                    <li><a href="booking.html">Booking</a></li>
+                    <li><a href="analysis.html">Data Analysis</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Our Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#">AI-Powered Advisory</a></li>
+                    <li><a href="#">Kisan Sakhi Rover</a></li>
+                    <li><a href="#">Intercropping Guidance</a></li>
+                    <li><a href="#">Weather Alerts</a></li>
+                    <li><a href="#">Government Scheme Updates</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <ul class="footer-links">
+                    <li>📞 +91 98765 43210</li>
+                    <li>📧 info@kisanmitrum.com</li>
+                    <li>📍 Kerala, India</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Kisanmitrum. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/analysis.js"></script>
+</body>
+</html>

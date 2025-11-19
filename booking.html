@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Rover - Kisanmitrum</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/booking.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-text">Kisan<span>mitrum</span></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="schemes.html">Schemes</a></li>
+                <li><a href="ecommerce.html">E-commerce</a></li>
+                <li><a href="booking.html" class="active">Booking</a></li>
+                <li><a href="analysis.html">Data Analysis</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="page-header">
+            <h1>🌾 Book Kisan Sakhi Rover</h1>
+            <p>Cost-effective soil testing with our smart rover - Pay only when you need it</p>
+        </section>
+
+        <!-- Rover Features -->
+        <section class="rover-features">
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">📊</div>
+                    <h4>Soil Analysis</h4>
+                    <p>pH, moisture, temperature sensors</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">💰</div>
+                    <h4>Pay-Per-Use</h4>
+                    <p>No upfront investment required</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🌧️</div>
+                    <h4>Weather Resistant</h4>
+                    <p>Works in all conditions</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Form -->
+        <section class="booking-form-section">
+            <div class="booking-card">
+                <h3>Book Your Soil Test</h3>
+                <form class="booking-form">
+                    <div class="form-group">
+                        <label>Farm Location</label>
+                        <input type="text" placeholder="Enter your farm address" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Preferred Date</label>
+                        <input type="date" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Farm Size</label>
+                        <select required>
+                            <option value="">Select acreage</option>
+                            <option value="1">Less than 1 acre</option>
+                            <option value="1-5">1-5 acres</option>
+                            <option value="5+">5+ acres</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Current Crops</label>
+                        <input type="text" placeholder="e.g., Rice, Coconut, Vegetables">
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Book Now (₹500)</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <!-- Same footer as index.html -->
+    </footer>
+
+    <script src="js/booking.js"></script>
+</body>
+</html>
